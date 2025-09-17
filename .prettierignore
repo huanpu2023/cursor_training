@@ -1,0 +1,9 @@
+# https://prettier.io/docs/en/ignore.html#ignoring-files-prettierignore
+# by default, prettier ignores files in `.prettierignore` and top-level `.gitignore` files.
+
+# tanstack
+routeTree.gen.ts
+
+# yarn berry
+.pnp.*
+.yarn/*

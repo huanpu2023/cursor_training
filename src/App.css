@@ -1,0 +1,9 @@
+@reference "tailwindcss";
+
+.app-container {
+  @apply min-h-screen flex items-center justify-center;
+}
+
+.app-content {
+  @apply text-center text-4xl;
+}

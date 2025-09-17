@@ -1,0 +1,85 @@
+# https://docs.github.com/en/get-started/git-basics/ignoring-files
+
+# coverage
+*.lcov
+.nyc_output
+coverage
+
+# cursor
+.cursor/rules/private/*.mdc
+.cursor/rules/private_rules/*.mdc
+.cursor/secrets.env
+.cursorrules
+
+# dependency
+node_modules
+
+# dotenv
+.env
+.env.*
+.env*.local
+!.env.default
+
+# eslint
+.eslintcache
+
+# ide
+.idea
+*.code-workspace
+
+# jest
+.jest-cache
+.jestcache
+
+# logs
+.pnpm-debug.log*
+*.log
+lerna-debug.log*
+logs
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# misc
+.DS_Store
+*.pem
+Thumbs.db
+
+# npm
+package-lock.json
+
+# runtime data
+*.pid
+*.pid.lock
+*.seed
+pids
+
+# typescript
+*.tsbuildinfo
+
+# workspace
+dist
+dist-ssr
+
+# vscode
+*.code-workspace
+
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.template.json
+
+# yarn classic
+.yarn-integrity
+.yarnrc
+
+# yarn berry
+# https://yarnpkg.com/getting-started/qa#which-files-should-be-gitignored
+.pnp.*
+.yarn/*
+# !.yarn/cache
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
